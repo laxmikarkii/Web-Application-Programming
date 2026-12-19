@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Laxmi Karki</title>
+  </head>
+  <body id="top">
+    <header>
+      <h1>Laxmi Karki</h1>
+      <p>
+        A third-year Computer Engineering student interested in programming and
+        web development.
+      </p>
+    </header>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a> 
+      <a href="#education">Education</a>
+      <a href="#interests">Interests</a> 
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <img
+          src="images/profile.jpg"
+          alt="Photograph of Laxmi Karki"
+          width="150"
+        />
+        <p>
+          Hello! My name is Laxmi Karki. I am a third-year Computer Engineering
+          student at Tribhuvan University, Institute of Engineering.
+        </p>
+        <p>
+          I am currently exploring web development, Python, databases and other
+          computer engineering subjects.
+        </p>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Level</th>
+              <th scope="col">Institution</th>
+              <th scope="col">Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bachelor's in Computer Engineering</td>
+              <td>Institute of Engineering, Tribhuvan University</td>
+              <td>2024 – Present</td>
+            </tr>
+            <tr>
+              <td>+2 / Higher Secondary</td>
+              <td>Xavier International College</td>
+              <td>2021</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="interests">
+        <div class="interests-layout">
+          <div class="interest-box">
+            <h3>My Hobbies</h3>
+            <ul>
+              <li>Learning about new technology</li>
+              <li>Reading</li>
+              <li>Listening to music</li>
+              <li>Exploring creative ideas</li>
+            </ul>
+          </div>
+
+          <div class="interest-box">
+            <h3>My Goals</h3>
+            <ul>
+              <li>Complete my degree</li>
+              <li>Gain experience in web development</li>
+              <li>Contribute to open-source projects</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form method="post">
+          <p>
+            <label for="full-name">Full name:</label>
+            <input type="text" id="full-name" name="full_name" required />
+          </p>
+
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+
+          <p>
+            <label for="phone">Phone (10 digits):</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              pattern="[0-9]{10}"
+              minlength="10"
+              maxlength="10"
+              title="Enter exactly 10 digits."
+              required
+            />
+          </p>
+
+          <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other" />
+            <label for="other">Other</label>
+          </fieldset>
+
+          <p>
+            <label for="program">Program:</label>
+            <select id="program" name="program" required>
+              <option value="">-- Select --</option>
+              <option value="computer-engineering">Computer Engineering</option>
+              <option value="civil-engineering">Civil Engineering</option>
+              <option value="electrical-engineering">
+                Electrical Engineering
+              </option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Interests</legend>
+            <input
+              type="checkbox"
+              id="web-development"
+              name="interests"
+              value="web-development"
+            />
+            <label for="web-development">Web development</label>
+
+            <input
+              type="checkbox"
+              id="programming"
+              name="interests"
+              value="programming"
+            />
+            <label for="programming">Programming</label>
+
+            <input
+              type="checkbox"
+              id="technology"
+              name="interests"
+              value="technology"
+            />
+            <label for="technology">Technology</label>
+          </fieldset>
+
+          <p>
+            <label for="message">Message:</label><br />
+            <textarea class="form-control" id="message" name="message" rows="5" cols="30"></textarea>
+          </p>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Laxmi Karki | <a href="#top">Back to top</a></p>
+    </footer>
+  </body>
+</html>

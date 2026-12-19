@@ -1,0 +1,147 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6; /* it controls the spacing between lines of text */
+    background-color:rgb(248, 249, 241); /*for overall page background */
+    margin: 0;
+}
+
+h1{
+    font-size: 32px;
+
+}
+
+h2{
+    font-size: 24px; /* to make size of h2 smaller than h1 */
+    color:rgb(25, 25, 88);
+}
+
+header{
+    background-color: rgb(25, 25, 88); /*for header background */
+    color: white; /*for header text color */
+    padding: 20px; /* for spacing around the header content */
+    text-align: center;
+}
+
+header h1{
+    margin: 0; /* to remove default margin around the header */
+}
+
+header p{
+    margin-bottom: 10px;
+}
+
+nav{
+    display:flex;
+    justify-content: center; /* to center the navigation links */
+    align-items: center; /* to vertically align the navigation links */
+    gap: 20px; /* to add spacing between the navigation links */
+    background-color: rgb(47, 47, 92);
+}
+
+nav a{
+    color: white; /* for navigation link text color */
+    text-decoration: none; /* to remove underline from links */
+    padding: 8px 12px; /* to add spacing around the navigation links */
+}
+
+nav a:hover{ /* for hover effect on navigation links. It is a CSS pseudo-class.*/
+    background-color: rgb(33, 33, 94); /* for hover effect on navigation links */
+    border-radius: 5px; /* to round the corners of the navigation links */
+}
+
+main{
+    width: 90%; /* takes up 90% of the width of the page */
+    max-width: 800px; /* prevents the content from becoming too wide */
+    margin: 25px auto; /* centers the main content adn adds space above and below  */
+}
+
+section{
+    background-color:white; /* Gives section a white background */
+    border: 1px solid rgb(202, 202, 168); 
+    border-radius: 10px; /* Rounds yje corners of each section*/
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.3s ease; /* Makes the hover shadow change smoothly */
+}
+
+section:hover{
+    box-shadow: 0 3px 10px rgb(83, 74, 130);  /* Adds a subtle shadow when hovered */
+}
+
+#about img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /*When the image has equal width and height, it creates a circle*/
+    object-fit:cover; /*scales and crops the image to fill the square while preserving its proportions.*/
+}
+
+.interests-layout{
+    display:flex;
+    flex-wrap:wrap; /* allows boxes to move onto another line*/
+    gap:20px; /* Space between two boxes*/
+}
+
+.interest-box {
+    flex: 1 1 250px; /* Allows boxes tp grow and shrinnk, strats at 250 px*/
+    min-width:0; /* Allows items to shrink without forcing overflow */
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse; /* Joins adjacent table borders*/
+    margin-top: 15px;
+}
+
+th, td{
+    border: 1px solid black; /* adds borders to table cells*/
+    padding: 12px; /* To add internal spacing inside cells*/
+    text-align: left;
+}
+
+th {
+    background-color: rgb(74, 72, 72); /* Gives the table header a dark background*/
+    color: white;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border:1px solid #ccc; /* adds light border*/
+    border-radius: 5px; /* rounds the corner */
+    font-family: inherit; /* uses the same font as the parent */
+}
+
+fieldset {
+    border: 1px solid #d1d5db; 
+    border-radius: 5px; 
+    padding: 15px;
+    margin-bottom: 15px; /* Adds space below the fieldset */
+}
+
+legend {
+    font-weight: bold; /* Makes the fieldset title bold */
+    color: #203b5d; /* Changes the title colour */
+}
+
+button[type="submit"] {
+    background-color: #30435a;
+    color:white;
+    padding: 12px 25px;
+    border: none; /* removes default border*/
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer; /*shows a pointer cursor on hove */
+    transition: background-color 0.3s ease; /* Makes the colour change smooth */
+}
+
+button[type="submit"]:hover {
+    background-color: #385779; /* Darkens the button when hovered */
+}
