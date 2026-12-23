@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Homepage</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Four Quadrants -->
+    <main class="container">
+
+        <div class="quadrant" id="red"></div>
+
+        <div class="quadrant" id="blue"></div>
+
+        <div class="quadrant" id="green"></div>
+
+        <div class="quadrant" id="yellow"></div>
+
+    </main>
+
+
+    <!-- Login Button -->
+    <button id="loginBtn">Login</button>
+
+
+    <!-- Login Popup -->
+    <div class="popup-overlay" id="popup">
+
+        <div class="popup-box">
+
+            <h2>Login</h2>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter username"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter password"
+            >
+
+            <button id="okayBtn">Okay</button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
