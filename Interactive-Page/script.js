@@ -6,24 +6,6 @@ const green = document.getElementById("green");
 const yellow = document.getElementById("yellow");
 
 
-// Changing quadrant colours
-// red.addEventListener("click", function() {
-//     red.style.backgroundColor = "red";
-// });
-
-// blue.addEventListener("click", function() {
-//     blue.style.backgroundColor = "blue";
-// });
-
-// green.addEventListener("click", function() {
-//     green.style.backgroundColor = "green";
-// });
-
-// yellow.addEventListener("click", function() {
-//     yellow.style.backgroundColor = "yellow";
-// });
-
-
 // Selecting popup elements
 const loginBtn = document.getElementById("loginBtn");
 const popup = document.getElementById("popup");
